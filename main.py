@@ -6,6 +6,8 @@ The entry is 101 characters (18 words), inside the 1-160 gate and the 25-word li
 
 import os
 
+# Chair-clothes percentage joke in second-person tip voice: the progress
+# bar form itself carries the punchline (94% clean, 6% tomorrow's outfit).
 TEXT = "Tip: the clothes on your chair are 94% clean, and the last 6% is tomorrow's outfit, already selected."
 
 def main():

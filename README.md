@@ -1,9 +1,11 @@
-# Funniest Loading Screen Tip for Real Life Wins
+# Funniest Loading Screen Tip for Real Life Wins — entry
 
-Entry for the make.fun bounty: Funniest Loading Screen Tip for Real Life Wins.
+A one-sentence loading-screen tip about surviving everyday adult life,
+written for the make.fun bounty of the same name.
 
-![make.fun](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb.svg)
-![rank](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/jennair/loading-tip-2026-12-12/rank.svg)
-![reward](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/jennair/loading-tip-2026-12-12/reward.svg)
+![bounty badge](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb.svg)
+![rank badge](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/jennair/loading-tip-2026-12-12/rank.svg)
+![reward badge](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/jennair/loading-tip-2026-12-12/reward.svg)
 
-Run: `python3 main.py` writes the entry text to `${OUTPUT_DIR:-/output}/entry.txt`.
+The program is pure Python stdlib: running `python3 main.py` writes the
+entry text to `$OUTPUT_DIR/entry.txt`, defaulting to `/output/entry.txt`.
